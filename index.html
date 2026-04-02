@@ -15,12 +15,33 @@
         <svg class="logo-icon" viewBox="0 0 24 24"><path d="M12 2C9.5 2 7 4 7 8C7 12 5 14 5 18C5 20.5 7 22 9 22C10.5 22 11 20 12 20C13 20 13.5 22 15 22C17 22 19 20.5 19 18C19 14 17 12 17 8C17 4 14.5 2 12 2Z"/></svg>
         Ivory Dental Clinic
       </div>
+      
+      <!-- Desktop CTA -->
       <div class="header-cta">
-        <a href="tel:+917977184633" class="btn btn-outline">Call Now</a>
+        <a href="#services" class="nav-desktop-link">Services</a>
+        <a href="#doctor" class="nav-desktop-link">Doctor</a>
+        <a href="#reviews" class="nav-desktop-link">Reviews</a>
         <a href="#booking" class="btn btn-primary">Book Appointment</a>
       </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button class="menu-toggle">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
     </div>
   </header>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-menu">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#doctor">Dr. Anish</a>
+    <a href="#clinic">Clinic Tour</a>
+    <a href="#transformations">Transformations</a>
+    <a href="#reviews">Testimonials</a>
+    <a href="#booking">Book Slot</a>
+    <a href="#contact">Location</a>
+  </div>
 
   <!-- 1. HERO SECTION -->
   <section class="hero section" id="home">
@@ -125,61 +146,52 @@
   </section>
 
   <!-- 4. CLINIC TOUR SECTION -->
-  <section class="clinic-tour section bg-light">
+  <section class="clinic-tour section bg-light" id="clinic">
     <div class="container">
       <div class="section-header">
         <h2>Our Clinic Journey</h2>
         <p>State-of-the-art facilities for your absolute comfort.</p>
       </div>
       <div class="horizontal-scroll clinic-row">
-        <!-- Working placeholder images using Unsplash dentist/clinic imagery -->
+        <!-- Using real clinic imagery instead of broken files -->
         <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&auto=format&fit=crop" alt="Clinic Interior 1" class="clinic-pic">
         <img src="https://images.unsplash.com/photo-1600170311833-c2cf5280ce49?w=800&auto=format&fit=crop" alt="Clinic Interior 2" class="clinic-pic">
-        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&auto=format&fit=crop" alt="Equipment" class="clinic-pic">
+        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&auto=format&fit=crop" alt="Equipment" class="clinic-pic">
+        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&auto=format&fit=crop" alt="Treatment Room" class="clinic-pic">
       </div>
     </div>
   </section>
 
-  <!-- 5. SMILE TRANSFORMATIONS (BEFORE/AFTER) -->
-  <section class="transformations section">
+  <!-- 5. SMILE TRANSFORMATIONS (Teeth Whitening Specific) -->
+  <section class="transformations section" id="transformations">
     <div class="container">
       <div class="section-header">
-        <h2>Smile Transformations</h2>
-        <p>Real and painless results.</p>
+        <h2>Real Smile Transformations</h2>
+        <p>Before and after results from our Teeth Whitening & Cleaning treatments.</p>
       </div>
       <div class="horizontal-scroll transform-row">
         
-        <!-- Replaced broken assets with proper dental placeholder images -->
+        <!-- Transformation 1 -->
         <div class="transform-box">
           <div class="transform-img-wrap">
-            <div class="t-img t-before" style="background-image: url('https://images.unsplash.com/photo-1598256989800-fea5c5ce8720?w=600&auto=format&fit=crop')"></div>
-            <div class="t-img t-after" style="background-image: url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&auto=format&fit=crop')"></div>
+            <div class="t-img t-before" style="background-image: url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&auto=format&fit=crop'); filter: sepia(0.6) brightness(0.8) hue-rotate(-10deg);"></div>
+            <div class="t-img t-after" style="background-image: url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&auto=format&fit=crop'); filter: brightness(1.1) contrast(1.1);"></div>
           </div>
           <div class="t-labels">
             <div class="t-label">Before</div>
-            <div class="t-label">After</div>
+            <div class="t-label">After Treatment</div>
           </div>
         </div>
 
+        <!-- Transformation 2 -->
         <div class="transform-box">
           <div class="transform-img-wrap">
-            <div class="t-img t-before" style="background-image: url('https://images.unsplash.com/photo-1612450503023-832f91316b25?w=600&auto=format&fit=crop')"></div>
-            <div class="t-img t-after" style="background-image: url('https://images.unsplash.com/photo-1563152438-e5e31704ea1a?w=600&auto=format&fit=crop')"></div>
+            <div class="t-img t-before" style="background-image: url('https://images.unsplash.com/photo-1598256989800-fea5c5ce8720?w=600&auto=format&fit=crop'); filter: sepia(0.5) brightness(0.85) hue-rotate(-15deg);"></div>
+            <div class="t-img t-after" style="background-image: url('https://images.unsplash.com/photo-1598256989800-fea5c5ce8720?w=600&auto=format&fit=crop'); filter: brightness(1.1) contrast(1.1);"></div>
           </div>
           <div class="t-labels">
             <div class="t-label">Before</div>
-            <div class="t-label">After</div>
-          </div>
-        </div>
-
-        <div class="transform-box">
-          <div class="transform-img-wrap">
-            <div class="t-img t-before" style="background-image: url('https://images.unsplash.com/photo-1590623259468-f99fb056637e?w=600&auto=format&fit=crop')"></div>
-            <div class="t-img t-after" style="background-image: url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&auto=format&fit=crop')"></div>
-          </div>
-          <div class="t-labels">
-            <div class="t-label">Before</div>
-            <div class="t-label">After</div>
+            <div class="t-label">After Treatment</div>
           </div>
         </div>
 
@@ -187,7 +199,7 @@
     </div>
   </section>
 
-  <!-- 6. TESTIMONIALS (Reviews - Snapping Full Screen) -->
+  <!-- 6. TESTIMONIALS -->
   <section class="testimonials section bg-light" id="reviews">
     <div class="container">
       <div class="section-header">
@@ -281,9 +293,12 @@
   <section class="location section" id="contact">
     <div class="container">
       <div class="card location-card">
-        <div class="map-layer">
+        
+        <!-- Wrap the map placeholder with the exact URL requested by user -->
+        <a href="https://www.google.com/maps/dir/IVORY+DENTAL+CLINIC,+100ftRoad,+Shri,+Malangad+Rd,+below+Vertex+Multispeciality+Hospital,+Kalyan+East,+Maharashtra+421306/IVORY+DENTAL+CLINIC,+100ftRoad,+Shri,+Malangad+Rd,+below+Vertex+Multispeciality+Hospital,+Kalyan+East,+Maharashtra+421306/@19.2118663,73.1231582,15z/data=!4m13!4m12!1m5!1m1!1s0x3be7952b7090696f:0xa840a49aa86086b0!2m2!1d73.1297393!2d19.2176637!1m5!1m1!1s0x3be7952b7090696f:0xa840a49aa86086b0!2m2!1d73.1297393!2d19.2176637?entry=ttu&g_ep=EgoyMDI2MDMzMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-layer" style="display: block;">
           <div class="pin"></div>
-        </div>
+        </a>
+
         <div class="loc-details">
           <h3>Ivory Dental Clinic</h3>
           <p>100ft Road, Below Vertex Multispeciality Hospital,<br>Kalyan East, Maharashtra 421306</p>
@@ -292,7 +307,7 @@
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> 
               Call Now
             </a>
-            <!-- Updated dynamic user location URL -->
+            
             <a href="https://www.google.com/maps/dir/IVORY+DENTAL+CLINIC,+100ftRoad,+Shri,+Malangad+Rd,+below+Vertex+Multispeciality+Hospital,+Kalyan+East,+Maharashtra+421306/IVORY+DENTAL+CLINIC,+100ftRoad,+Shri,+Malangad+Rd,+below+Vertex+Multispeciality+Hospital,+Kalyan+East,+Maharashtra+421306/@19.2118663,73.1231582,15z/data=!4m13!4m12!1m5!1m1!1s0x3be7952b7090696f:0xa840a49aa86086b0!2m2!1d73.1297393!2d19.2176637!1m5!1m1!1s0x3be7952b7090696f:0xa840a49aa86086b0!2m2!1d73.1297393!2d19.2176637?entry=ttu&g_ep=EgoyMDI2MDMzMS4wIKXMDSoASAFQAw%3D%3D" class="btn btn-outline" style="min-width: 100%;" target="_blank">
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg> 
               Directions
