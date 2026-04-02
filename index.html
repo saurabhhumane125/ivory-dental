@@ -24,7 +24,7 @@
 
   <!-- 1. HERO CARD -->
   <section class="hero section">
-    <div class="container grid grid-2">
+    <div class="container grid grid-2 hero-grid">
       <div class="hero-content">
         <h1>Painless Dental Care<br>in Kalyan East</h1>
         <p class="hero-subtitle">Smile confidently again with advanced treatment.</p>
@@ -57,13 +57,30 @@
         </div>
       </div>
       <div class="hero-image-wrap">
-        <img src="assets/images/hero-clinic.png" alt="Ivory Dental Clinic Interior">
+        <div class="doctor-highlight-bg">
+          <img src="assets/images/dr-anish.png" alt="Dr. Anish - Ivory Dental Clinic" class="hero-doctor-img" onerror="this.src='https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=800&auto=format&fit=crop'">
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 2. SERVICES SECTION -->
-  <section class="services section bg-light" id="services">
+  <!-- 2. CLINIC TOUR SECTION -->
+  <section class="clinic-tour section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Clinic</h2>
+        <p>State-of-the-art facilities for your comfort.</p>
+      </div>
+      <div class="horizontal-scroll clinic-row">
+        <img src="assets/images/hero-clinic.png" alt="Clinic Interior 1" class="clinic-pic" onerror="this.src='https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&auto=format&fit=crop'">
+        <img src="assets/images/clinic1.png" alt="Clinic Interior 2" class="clinic-pic" onerror="this.src='https://images.unsplash.com/photo-1600170311833-c2cf5280ce49?w=800&auto=format&fit=crop'">
+        <img src="assets/images/clinic2.png" alt="Clinic Interior 3" class="clinic-pic" onerror="this.src='https://images.unsplash.com/photo-1549488349-2e1180fb785a?w=800&auto=format&fit=crop'">
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SERVICES SECTION -->
+  <section class="services section" id="services">
     <div class="container">
       <div class="section-header">
         <h2>Our Premium Services</h2>
@@ -95,15 +112,15 @@
     </div>
   </section>
 
-  <!-- 3. ABOUT DOCTOR -->
-  <section class="about section" id="doctor">
+  <!-- 4. ABOUT DOCTOR -->
+  <section class="about section bg-light" id="doctor">
     <div class="container grid grid-2 gap-lg">
       <div class="about-image">
         <!-- Using real visual doctor image -->
         <img src="assets/images/dr-anish.png" alt="Dr. Anish" onerror="this.src='https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=80&w=800&auto=format&fit=crop'">
       </div>
       <div class="about-content">
-        <h2>Dr. Anish</h2>
+        <h2>About Dr. Anish</h2>
         <div class="doc-subtitle">BDS · Chief Dental Surgeon</div>
         <p>I started Ivory because I was tired of seeing patients treated like numbers. Every person who sits in my chair gets the same thing — my full attention, an honest opinion, and zero pressure.</p>
         
@@ -123,18 +140,22 @@
         </div>
         
         <p>Committed to providing exceptional, painless dental care for you and your whole family. If you don't need a procedure, I'll tell you. That's a promise.</p>
+        <div class="btn-group" style="margin-top: 20px;">
+            <a href="tel:+917977184633" class="btn btn-outline" style="width:fit-content;">Contact Dr. Anish</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 4. SMILE TRANSFORMATIONS (Visual Trust) -->
-  <section class="transformations section bg-light">
+  <!-- 5. SMILE TRANSFORMATIONS (Auto Horizon Scroll) -->
+  <section class="transformations section">
     <div class="container">
       <div class="section-header">
         <h2>Smile Transformations</h2>
         <p>Real results from our clinic.</p>
       </div>
-      <div class="grid grid-2 transform-grid">
+      <!-- Horizontal Auto Scroll Wrapper for Mobile & Desktop -->
+      <div class="horizontal-scroll transform-row">
         <div class="transform-box">
           <div class="transform-img-wrap">
             <div class="t-img t-before" style="background-image: url('assets/images/before.jpg')"></div>
@@ -155,18 +176,29 @@
             <div class="t-label">After</div>
           </div>
         </div>
+        <div class="transform-box">
+          <div class="transform-img-wrap">
+            <div class="t-img t-before" style="background-image: url('assets/images/before3.jpg')"></div>
+            <div class="t-img t-after" style="background-image: url('assets/images/after3.jpg')"></div>
+          </div>
+          <div class="t-labels">
+            <div class="t-label">Before</div>
+            <div class="t-label">After</div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 5. TESTIMONIALS -->
-  <section class="testimonials section" id="reviews">
+  <!-- 6. TESTIMONIALS (Auto Horiz Scroll) -->
+  <section class="testimonials section bg-light" id="reviews">
     <div class="container">
       <div class="section-header">
         <h2>Patient Testimonials</h2>
         <p>Hear from families who trust us.</p>
       </div>
-      <div class="grid grid-3">
+      <!-- Horizontal Auto Scroll Wrapper -->
+      <div class="horizontal-scroll reviews-row">
         <div class="testimonial-card">
           <div class="stars">★★★★★</div>
           <p class="quote">"My whole family sees Dr. Anish and we've always felt well cared for. He was very gentle and explained everything clearly."</p>
@@ -191,11 +223,19 @@
             <div class="author-name">Rajani K.</div>
           </div>
         </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"Good service and affordable pricing for root canal. The doctor is extremely polite."</p>
+          <div class="author">
+            <div class="author-avatar">V</div>
+            <div class="author-name">Vinod M.</div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 6. HIGH CONTRAST BOOKING SECTION -->
+  <!-- 7. HIGH CONTRAST BOOKING SECTION -->
   <section class="booking section dark-bg" id="booking">
     <div class="container text-center">
       <h2>Ready to fix your smile?</h2>
@@ -207,7 +247,7 @@
     </div>
   </section>
 
-  <!-- 7. LOCATION -->
+  <!-- 8. LOCATION -->
   <section class="location section" id="contact">
     <div class="container">
       <div class="card location-card">
@@ -232,11 +272,12 @@
     </div>
   </section>
 
-  <!-- 8. STICKY MOBILE CTA -->
+  <!-- 9. STICKY MOBILE CTA -->
   <div class="sticky-mobile">
     <a href="tel:+917977184633" class="btn btn-primary" style="flex: 1;">Call</a>
     <a href="https://wa.me/917977184633?text=Hi%20I%20want%20to%20book%20an%20appointment" class="btn btn-whatsapp" style="flex: 1;">WhatsApp</a>
   </div>
 
+  <script src="script.js"></script>
 </body>
 </html>
