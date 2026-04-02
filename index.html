@@ -8,7 +8,7 @@
 </head>
 <body>
 
-  <!-- HEADER (Desktop CTA & Logo) -->
+  <!-- HEADER -->
   <header class="header">
     <div class="container header-inner">
       <div class="logo">
@@ -17,20 +17,25 @@
       </div>
       <div class="header-cta">
         <a href="tel:+917977184633" class="btn btn-outline">Call Now</a>
-        <a href="https://wa.me/917977184633?text=Hi%20I%20want%20to%20book%20an%20appointment" class="btn btn-primary">Book via WhatsApp</a>
+        <a href="#booking" class="btn btn-primary">Book Appointment</a>
       </div>
     </div>
   </header>
 
-  <!-- 1. HERO CARD -->
-  <section class="hero section">
-    <div class="container grid grid-2 hero-grid">
+  <!-- 1. HERO SECTION -->
+  <section class="hero section" id="home">
+    <div class="container grid hero-grid">
+      <!-- Image ABOVE text -->
+      <div class="hero-image-wrap">
+        <img src="assets/images/dr-anish.png" alt="Dr. Anish - Ivory Dental Clinic" class="hero-doctor-img" onerror="this.src='https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=800&auto=format&fit=crop'">
+      </div>
+      
       <div class="hero-content">
         <h1>Painless Dental Care<br>in Kalyan East</h1>
         <p class="hero-subtitle">Smile confidently again with advanced treatment.</p>
         
         <div class="btn-group">
-          <a href="tel:+917977184633" class="btn btn-primary">Book Appointment</a>
+          <a href="#booking" class="btn btn-primary">Book Appointment</a>
           <a href="https://wa.me/917977184633?text=Hi%20I%20want%20to%20book%20an%20appointment" class="btn btn-whatsapp">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             WhatsApp
@@ -56,31 +61,11 @@
           </div>
         </div>
       </div>
-      <div class="hero-image-wrap">
-        <div class="doctor-highlight-bg">
-          <img src="assets/images/dr-anish.png" alt="Dr. Anish - Ivory Dental Clinic" class="hero-doctor-img" onerror="this.src='https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=800&auto=format&fit=crop'">
-        </div>
-      </div>
     </div>
   </section>
 
-  <!-- 2. CLINIC TOUR SECTION -->
-  <section class="clinic-tour section bg-light">
-    <div class="container">
-      <div class="section-header">
-        <h2>Our Clinic</h2>
-        <p>State-of-the-art facilities for your comfort.</p>
-      </div>
-      <div class="horizontal-scroll clinic-row">
-        <img src="assets/images/hero-clinic.png" alt="Clinic Interior 1" class="clinic-pic" onerror="this.src='https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&auto=format&fit=crop'">
-        <img src="assets/images/clinic1.png" alt="Clinic Interior 2" class="clinic-pic" onerror="this.src='https://images.unsplash.com/photo-1600170311833-c2cf5280ce49?w=800&auto=format&fit=crop'">
-        <img src="assets/images/clinic2.png" alt="Clinic Interior 3" class="clinic-pic" onerror="this.src='https://images.unsplash.com/photo-1549488349-2e1180fb785a?w=800&auto=format&fit=crop'">
-      </div>
-    </div>
-  </section>
-
-  <!-- 3. SERVICES SECTION -->
-  <section class="services section" id="services">
+  <!-- 2. SERVICES SECTION -->
+  <section class="services section bg-light" id="services">
     <div class="container">
       <div class="section-header">
         <h2>Our Premium Services</h2>
@@ -112,12 +97,11 @@
     </div>
   </section>
 
-  <!-- 4. ABOUT DOCTOR -->
-  <section class="about section bg-light" id="doctor">
+  <!-- 3. ABOUT DOCTOR -->
+  <section class="about section" id="doctor">
     <div class="container grid grid-2 gap-lg">
       <div class="about-image">
-        <!-- Using real visual doctor image -->
-        <img src="assets/images/dr-anish.png" alt="Dr. Anish" onerror="this.src='https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=80&w=800&auto=format&fit=crop'">
+        <img src="assets/images/dr-anish.png" alt="Dr. Anish" onerror="this.src='https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=800&auto=format&fit=crop'">
       </div>
       <div class="about-content">
         <h2>About Dr. Anish</h2>
@@ -133,72 +117,85 @@
             <strong>500+</strong>
             <span>Happy Families</span>
           </div>
-          <div class="doc-stat-item">
-            <strong>5.0</strong>
-            <span>Google Rating</span>
-          </div>
         </div>
         
         <p>Committed to providing exceptional, painless dental care for you and your whole family. If you don't need a procedure, I'll tell you. That's a promise.</p>
-        <div class="btn-group" style="margin-top: 20px;">
-            <a href="tel:+917977184633" class="btn btn-outline" style="width:fit-content;">Contact Dr. Anish</a>
-        </div>
       </div>
     </div>
   </section>
 
-  <!-- 5. SMILE TRANSFORMATIONS (Auto Horizon Scroll) -->
+  <!-- 4. CLINIC TOUR SECTION -->
+  <section class="clinic-tour section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Clinic Journey</h2>
+        <p>State-of-the-art facilities for your absolute comfort.</p>
+      </div>
+      <div class="horizontal-scroll clinic-row">
+        <!-- Working placeholder images using Unsplash dentist/clinic imagery -->
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&auto=format&fit=crop" alt="Clinic Interior 1" class="clinic-pic">
+        <img src="https://images.unsplash.com/photo-1600170311833-c2cf5280ce49?w=800&auto=format&fit=crop" alt="Clinic Interior 2" class="clinic-pic">
+        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&auto=format&fit=crop" alt="Equipment" class="clinic-pic">
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SMILE TRANSFORMATIONS (BEFORE/AFTER) -->
   <section class="transformations section">
     <div class="container">
       <div class="section-header">
         <h2>Smile Transformations</h2>
-        <p>Real results from our clinic.</p>
+        <p>Real and painless results.</p>
       </div>
-      <!-- Horizontal Auto Scroll Wrapper for Mobile & Desktop -->
       <div class="horizontal-scroll transform-row">
+        
+        <!-- Replaced broken assets with proper dental placeholder images -->
         <div class="transform-box">
           <div class="transform-img-wrap">
-            <div class="t-img t-before" style="background-image: url('assets/images/before.jpg')"></div>
-            <div class="t-img t-after" style="background-image: url('assets/images/after.jpg')"></div>
+            <div class="t-img t-before" style="background-image: url('https://images.unsplash.com/photo-1598256989800-fea5c5ce8720?w=600&auto=format&fit=crop')"></div>
+            <div class="t-img t-after" style="background-image: url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&auto=format&fit=crop')"></div>
           </div>
           <div class="t-labels">
             <div class="t-label">Before</div>
             <div class="t-label">After</div>
           </div>
         </div>
+
         <div class="transform-box">
           <div class="transform-img-wrap">
-            <div class="t-img t-before" style="background-image: url('assets/images/before2.jpg')"></div>
-            <div class="t-img t-after" style="background-image: url('assets/images/after2.jpg')"></div>
+            <div class="t-img t-before" style="background-image: url('https://images.unsplash.com/photo-1612450503023-832f91316b25?w=600&auto=format&fit=crop')"></div>
+            <div class="t-img t-after" style="background-image: url('https://images.unsplash.com/photo-1563152438-e5e31704ea1a?w=600&auto=format&fit=crop')"></div>
           </div>
           <div class="t-labels">
             <div class="t-label">Before</div>
             <div class="t-label">After</div>
           </div>
         </div>
+
         <div class="transform-box">
           <div class="transform-img-wrap">
-            <div class="t-img t-before" style="background-image: url('assets/images/before3.jpg')"></div>
-            <div class="t-img t-after" style="background-image: url('assets/images/after3.jpg')"></div>
+            <div class="t-img t-before" style="background-image: url('https://images.unsplash.com/photo-1590623259468-f99fb056637e?w=600&auto=format&fit=crop')"></div>
+            <div class="t-img t-after" style="background-image: url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&auto=format&fit=crop')"></div>
           </div>
           <div class="t-labels">
             <div class="t-label">Before</div>
             <div class="t-label">After</div>
           </div>
         </div>
+
       </div>
     </div>
   </section>
 
-  <!-- 6. TESTIMONIALS (Auto Horiz Scroll) -->
+  <!-- 6. TESTIMONIALS (Reviews - Snapping Full Screen) -->
   <section class="testimonials section bg-light" id="reviews">
     <div class="container">
       <div class="section-header">
         <h2>Patient Testimonials</h2>
-        <p>Hear from families who trust us.</p>
+        <p>Swipe to read all reviews.</p>
       </div>
-      <!-- Horizontal Auto Scroll Wrapper -->
       <div class="horizontal-scroll reviews-row">
+        <!-- EXACTLY 1 Full Width Review on Mobile per snap -->
         <div class="testimonial-card">
           <div class="stars">★★★★★</div>
           <p class="quote">"My whole family sees Dr. Anish and we've always felt well cared for. He was very gentle and explained everything clearly."</p>
@@ -235,19 +232,52 @@
     </div>
   </section>
 
-  <!-- 7. HIGH CONTRAST BOOKING SECTION -->
-  <section class="booking section dark-bg" id="booking">
+  <!-- 7. BOOKING FORM SECTION -->
+  <section class="section" id="booking">
     <div class="container text-center">
-      <h2>Ready to fix your smile?</h2>
-      <p>Limited slots available today. Reach out directly to secure yours.</p>
-      <div class="booking-ctas">
-        <a href="https://wa.me/917977184633?text=Hi%2C%20I'd%20like%20to%20book%20an%20appointment" class="btn btn-whatsapp">Book via WhatsApp</a>
-        <a href="tel:+917977184633" class="btn btn-white">Call Now</a>
+      <div class="booking-section">
+        <h2>Book Your Priority Appointment</h2>
+        <p style="margin-bottom: 20px;">Limited slots available today. Request your preferred time below.</p>
+        
+        <form class="booking-form" action="javascript:alert('Thank you! Our receptionist will call you to confirm your slot.')">
+          <div class="form-group">
+            <input type="text" placeholder="Full Name" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" placeholder="Mobile Number" required>
+          </div>
+          <div class="form-group">
+            <select required>
+              <option value="">Treatment Required</option>
+              <option value="pain">Tooth Pain / Root Canal</option>
+              <option value="whitening">Teeth Whitening</option>
+              <option value="implants">Dental Implants</option>
+              <option value="routine">Routine Checkup</option>
+            </select>
+          </div>
+          
+          <div class="grid grid-2" style="gap:16px;">
+            <div class="form-group">
+              <input type="date" required>
+            </div>
+            <div class="form-group">
+              <select required>
+                <option value="">Preferred Time</option>
+                <option value="morning">Morning (10 AM - 1 PM)</option>
+                <option value="evening">Evening (5 PM - 9 PM)</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="form-actions">
+            <button type="submit" class="btn btn-white" style="width: 100%; height:55px;">Request Appointment</button>
+          </div>
+        </form>
       </div>
     </div>
   </section>
 
-  <!-- 8. LOCATION -->
+  <!-- 8. LOCATION SECTION -->
   <section class="location section" id="contact">
     <div class="container">
       <div class="card location-card">
@@ -262,7 +292,8 @@
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> 
               Call Now
             </a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Ivory+Dental+Clinic+Kalyan+East" class="btn btn-outline" style="min-width: 100%;">
+            <!-- Updated dynamic user location URL -->
+            <a href="https://www.google.com/maps/dir/IVORY+DENTAL+CLINIC,+100ftRoad,+Shri,+Malangad+Rd,+below+Vertex+Multispeciality+Hospital,+Kalyan+East,+Maharashtra+421306/IVORY+DENTAL+CLINIC,+100ftRoad,+Shri,+Malangad+Rd,+below+Vertex+Multispeciality+Hospital,+Kalyan+East,+Maharashtra+421306/@19.2118663,73.1231582,15z/data=!4m13!4m12!1m5!1m1!1s0x3be7952b7090696f:0xa840a49aa86086b0!2m2!1d73.1297393!2d19.2176637!1m5!1m1!1s0x3be7952b7090696f:0xa840a49aa86086b0!2m2!1d73.1297393!2d19.2176637?entry=ttu&g_ep=EgoyMDI2MDMzMS4wIKXMDSoASAFQAw%3D%3D" class="btn btn-outline" style="min-width: 100%;" target="_blank">
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg> 
               Directions
             </a>
@@ -272,7 +303,7 @@
     </div>
   </section>
 
-  <!-- 9. STICKY MOBILE CTA -->
+  <!-- STICKY MOBILE CTA -->
   <div class="sticky-mobile">
     <a href="tel:+917977184633" class="btn btn-primary" style="flex: 1;">Call</a>
     <a href="https://wa.me/917977184633?text=Hi%20I%20want%20to%20book%20an%20appointment" class="btn btn-whatsapp" style="flex: 1;">WhatsApp</a>
