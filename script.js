@@ -31,11 +31,11 @@ document.addEventListener('DOMContentLoaded', () => {
             // Format phone number and booking details
             const whatsappNumber = "917977184633"; // Replace with actual clinic number
             
-            const message = `*New Appointment Request*%0A%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Treatment:* ${treatment}%0A*Preferred Date:* ${date}%0A*Preferred Time:* ${time}`;
+            const message = `*New Appointment Request*\n\n*Name:* ${name}\n*Phone:* ${phone}\n*Treatment:* ${treatment}\n*Preferred Date:* ${date}\n*Preferred Time:* ${time}`;
             
-            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
+            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
             
-            window.open(whatsappUrl, '_blank');
+            window.location.href = whatsappUrl;
         });
     }
 });
